@@ -1,0 +1,13 @@
+{
+  "name": "PsicoApp",
+  "short_name": "Psico",
+  "description": "Asistente de bienestar emocional con IA",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#6750A4",
+  "theme_color": "#6750A4",
+  "icons": [
+    { "src": "/assets/icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml" },
+    { "src": "/assets/icons/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml" }
+  ]
+}
